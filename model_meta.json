@@ -1,0 +1,30 @@
+{
+  "task": "binary",
+  "features": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "AnyHealthcare",
+    "NoDocbcCost",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age",
+    "Education",
+    "Income"
+  ],
+  "positive_class": "At risk (prediabetes or diabetes)",
+  "roc_auc": 0.8138,
+  "pr_auc": 0.4618,
+  "note": "Duplicates dropped before split; imbalance via balanced sample weights; isotonic-calibrated probabilities."
+}
